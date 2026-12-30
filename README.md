@@ -1,2 +1,2 @@
 # N-Ai
-Its creating...
+Its creating, my cloude is resettings ☹️
